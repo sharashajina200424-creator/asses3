@@ -1,0 +1,27 @@
+import streamlit as st
+st.title("form")
+with st.form("my form"):
+    st.subheader("form")
+    st.write("Name: Shara Shajina")
+    st.image("image.png")
+    st.write("I am a Software Developer")
+    submit = st.form_submit_button("Submit")
+st.subheader("Education Qualification")
+st.write("B.Sc Computer Science")
+st.write("2022-2025")
+st.write("70%")
+st.subheader("Skills")
+st.write("c++")
+st.write("C")
+st.write("java")
+st.subheader("Project")
+st.title("Website Project")
+col1, col2 = st.columns(2)
+with col1:
+    st.image("image.png")
+with col2:
+    st.image("image.png")
+st.subheader("Contact Details")
+st.write("sharashajina2004@gmail.com")
+st.write("linkedin.com/sharashajina")
+st.write("github.com/sharashajina")
